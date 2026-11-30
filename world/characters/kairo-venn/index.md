@@ -3,8 +3,7 @@ layout: world_entry
 type: character
 id: kairo-venn
 title: Kairo Venn
-summary: Un home de cabells platejats i ulls reconstruïts, amb dagues ocultes i un
-  rellotge heretat.
+summary: Un home alt i prim, de cabells platejats, ulleres fosques i expressió difícil de llegir.
 image: /world/characters/kairo-venn/portrait-industrial.png
 image_alt: Kairo Venn recolzat en un pilar de maó, amb el rellotge de butxaca a la mà, sota una passarel·la industrial.
 status: published
@@ -16,20 +15,6 @@ translation_key: character-kairo-venn
 section: characters
 ---
 
-Kairo Venn té vint-i-vuit anys i fa 1,86 metres. És prim i atlètic, amb una figura estilitzada que suggereix agilitat, resistència i precisió més que força bruta. Porta els cabells platejats, curts als costats i una mica més llargs i despentinats a la part superior. Les faccions definides, la mandíbula marcada i una expressió difícil de desxifrar completen el seu aspecte.
+Kairo Venn és alt i prim, amb una constitució atlètica i un rostre que sembla vorejar la trentena. Porta els cabells platejats, curts als costats i més llargs a dalt, lleugerament despentinats. Té la mandíbula marcada i unes faccions definides, però costa llegir-li l’expressió: les ulleres fosques li tapen els ulls. La muntura metàl·lica té les patilles amples, amb petits detalls de llautó.
 
-## Els ulls i les ulleres
-
-Va néixer cec. El seu pare, un científic, va recórrer a procediments clandestins i reconstruccions experimentals per donar-li la vista. El resultat li permet veure, però els seus ulls ja no són completament humans. Són sensibles a la llum solar i poden resultar pertorbadors a qui els contempla directament.
-
-Els protegeix amb unes ulleres de vidres foscos i muntura metàl·lica, discretes, amb petits detalls de llautó i mecanismes integrats a les patilles amples. També li serveixen per ocultar la naturalesa dels ulls i evitar preguntes incòmodes.
-
-## Vestimenta i equip
-
-Vesteix amb una elegància fosca i funcional. La peça més característica és un abric llarg, negre o gris carbó, de coll alt i teixit resistent, lleugerament gastat però cuidat. El tall li permet moure’s amb comoditat i amagar part de l’equip. A sota duu una camisa de tons apagats i una armilla fosca ajustada amb petits detalls metàl·lics. Un cinturó de cuir, corretges discretes, guants i botes altes resistents completen el conjunt.
-
-Porta diverses dagues ocultes entre l’abric i l’equip, distribuïdes per poder-les agafar ràpidament. Les coneix bé i les fa servir per defensar-se sense dependre d’armes aparatoses.
-
-## El rellotge del pare
-
-Conserva un rellotge de butxaca heretat del seu pare. La carcassa metàl·lica mostra petites marques del pas del temps, i el mecanisme conserva l’encant d’una època en què l’enginyeria semblava capaç de desafiar qualsevol límit.
+Vesteix un abric llarg de color gris carbó, de coll alt, gastat però ben cuidat. A sota hi duu una camisa apagada i una armilla fosca ajustada, amb una cadena de rellotge que travessa el davant. Els guants, el cinturó de cuir i les botes altes completen una indumentària sòbria, de peces que semblen triades per poder-s’hi moure amb comoditat. Hi ha una elegància discreta en el conjunt, sense res que destaqui tant com els cabells clars i els vidres foscos.

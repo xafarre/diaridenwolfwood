@@ -3,8 +3,7 @@ layout: world_entry
 type: character
 id: kairo-venn
 title: Kairo Venn
-summary: Un hombre de cabello plateado y ojos reconstruidos, con dagas ocultas y un
-  reloj heredado.
+summary: Un hombre alto y delgado, de cabello plateado, gafas oscuras y expresión difícil de leer.
 image: /world/characters/kairo-venn/portrait-industrial.png
 image_alt: Kairo Venn apoyado en un pilar de ladrillo, con el reloj de bolsillo en la mano, bajo una pasarela industrial.
 status: published
@@ -16,20 +15,6 @@ translation_key: character-kairo-venn
 section: characters
 ---
 
-Kairo Venn tiene veintiocho años y mide 1,86 metros. Es delgado y atlético, con una figura estilizada que sugiere agilidad, resistencia y precisión más que fuerza bruta. Lleva el cabello plateado, corto por los lados y algo más largo y despeinado por arriba. Las facciones definidas, la mandíbula marcada y una expresión difícil de descifrar completan su aspecto.
+Kairo Venn es alto y delgado, de constitución atlética y con un rostro que parece rondar los treinta años. Lleva el cabello plateado, corto por los lados y algo más largo por arriba, ligeramente despeinado. Tiene la mandíbula marcada y las facciones definidas, pero cuesta leerle la expresión: las gafas oscuras le cubren los ojos. La montura metálica tiene las patillas anchas, con pequeños detalles de latón.
 
-## Los ojos y las gafas
-
-Nació ciego. Su padre, un científico, recurrió a procedimientos clandestinos y reconstrucciones experimentales para darle la vista. El resultado le permite ver, pero sus ojos ya no son completamente humanos. Son sensibles a la luz solar y pueden resultar perturbadores para quien los contempla directamente.
-
-Los protege con unas gafas de cristales oscuros y montura metálica, discretas, con pequeños detalles de latón y mecanismos integrados en las patillas anchas. También le sirven para ocultar la naturaleza de sus ojos y evitar preguntas incómodas.
-
-## Vestimenta y equipo
-
-Viste con una elegancia oscura y funcional. Su prenda más característica es un abrigo largo, negro o gris carbón, de cuello elevado y tejido resistente, ligeramente desgastado pero cuidado. El corte le permite moverse con comodidad y ocultar parte del equipo. Debajo lleva una camisa de tonos apagados y un chaleco oscuro ajustado con pequeños detalles metálicos. Un cinturón de cuero, correas discretas, guantes y botas altas resistentes completan el conjunto.
-
-Lleva varias dagas ocultas entre el abrigo y el equipo, distribuidas para poder acceder a ellas rápidamente. Las conoce bien y las utiliza para defenderse sin depender de armas aparatosas.
-
-## El reloj de su padre
-
-Conserva un reloj de bolsillo heredado de su padre. La carcasa metálica presenta pequeñas marcas del paso del tiempo, y el mecanismo conserva el encanto de una época en que la ingeniería parecía capaz de desafiar cualquier límite.
+Viste un abrigo largo de color gris carbón, de cuello alto, desgastado pero bien cuidado. Debajo lleva una camisa de tonos apagados y un chaleco oscuro ajustado, con una cadena de reloj que cruza por delante. Los guantes, el cinturón de cuero y las botas altas completan una indumentaria sobria, con prendas que parecen elegidas para moverse con comodidad. El conjunto tiene una elegancia discreta; nada llama tanto la atención como el cabello claro y los cristales oscuros.

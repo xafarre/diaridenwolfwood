@@ -5,8 +5,8 @@ id: kairo-venn
 title: Kairo Venn
 summary: Un home de cabells platejats i ulls reconstruïts, amb dagues ocultes i un
   rellotge heretat.
-image: /world/characters/kairo-venn/reference-identity-turnaround.png
-image_alt: Kairo Venn de cos sencer, de front i de perfil, amb cabells platejats, ulleres fosques i abric llarg.
+image: /world/characters/kairo-venn/portrait-industrial.png
+image_alt: Kairo Venn recolzat en un pilar de maó, amb el rellotge de butxaca a la mà, sota una passarel·la industrial.
 status: published
 icon: null
 order: 70

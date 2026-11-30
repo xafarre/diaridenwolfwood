@@ -5,8 +5,8 @@ id: kairo-venn
 title: Kairo Venn
 summary: A silver-haired man with reconstructed eyes, concealed daggers and an inherited
   pocket watch.
-image: /world/characters/kairo-venn/reference-identity-turnaround.png
-image_alt: Full-length front and profile views of Kairo Venn, with silver hair, dark glasses and a long coat.
+image: /world/characters/kairo-venn/portrait-industrial.png
+image_alt: Kairo Venn leaning against a brick pillar, pocket watch in hand, beneath an industrial walkway.
 status: published
 icon: null
 order: 70

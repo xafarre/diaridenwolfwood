@@ -5,8 +5,8 @@ id: kairo-venn
 title: Kairo Venn
 summary: Un hombre de cabello plateado y ojos reconstruidos, con dagas ocultas y un
   reloj heredado.
-image: /world/characters/kairo-venn/reference-identity-turnaround.png
-image_alt: Kairo Venn de cuerpo entero, de frente y de perfil, con cabello plateado, gafas oscuras y abrigo largo.
+image: /world/characters/kairo-venn/portrait-industrial.png
+image_alt: Kairo Venn apoyado en un pilar de ladrillo, con el reloj de bolsillo en la mano, bajo una pasarela industrial.
 status: published
 icon: null
 order: 70

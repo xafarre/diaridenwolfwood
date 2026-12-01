@@ -14,6 +14,7 @@ status: published
 language: es
 translation_key: diary-act-8
 section: diary
+cover_image: /assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png
 images:
 - path: /assets/images/diary/acte-8/crida-kuma-jove/crida-kuma-jove.png
   alt: Kuma da órdenes ante el grupo, con Kuna sentada al fondo.

@@ -33,7 +33,7 @@ images:
   alt: Els venedors recullen quan el grup entra a la plaça del poble.
 - path: /assets/images/diary/acte-8/fabrica/fabrica.png
   alt: Kairo, Gebedayah i Nicholas examinen els indicis d’ocupació recent de la fàbrica.
-- path: /assets/images/diary/acte-8/retorn-placa/retorn-placa.png
+- path: /assets/images/diary/acte-8/retorn-placa-lateral/retorn-placa-lateral.png
   alt: Khor demana explicacions a Kuma davant de tres persones cremades; Kuna és entre
     els veïns commocionats.
 - path: /assets/images/diary/acte-8/kuna-silenci/kuna-silenci.png
@@ -345,7 +345,7 @@ L’olor de cremat ens hi rep abans que puguem entendre què hi ha passat. Kuma 
 La resposta no ens diu què ha passat abans que arribéssim. Segons ella, l’alcalde li ha donat informació. Ara és a terra, cremat. Kuma ja parla de marxar.
 
 <figure class="diary-illustration">
-  <img src="{{ '/assets/images/diary/acte-8/retorn-placa/retorn-placa.png' | relative_url }}" alt="Khor demana explicacions a Kuma davant de tres persones cremades; Kuna és entre els veïns commocionats." loading="lazy">
+  <img src="{{ '/assets/images/diary/acte-8/retorn-placa-lateral/retorn-placa-lateral.png' | relative_url }}" alt="Khor demana explicacions a Kuma davant de tres persones cremades; Kuna és entre els veïns commocionats." loading="lazy">
 </figure>
 
 Amb aquella olor encara al nas, li expliquem què hem trobat i tornem cap a la fàbrica. Kuna ens segueix. Khor se li acosta.

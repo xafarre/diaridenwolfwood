@@ -32,7 +32,7 @@ images:
   alt: Vendors pack up as the group enters the village square.
 - path: /assets/images/diary/acte-8/fabrica/fabrica.png
   alt: Kairo, Gebedayah and Nicholas examine signs of recent occupation in the factory.
-- path: /assets/images/diary/acte-8/retorn-placa/retorn-placa.png
+- path: /assets/images/diary/acte-8/retorn-placa-lateral/retorn-placa-lateral.png
   alt: Khor questions Kuma beside three burned people; Kuna stands among the shocked
     villagers.
 - path: /assets/images/diary/acte-8/kuna-silenci/kuna-silenci.png
@@ -344,7 +344,7 @@ The smell of burning reaches us before we can understand what has happened. Kuma
 Her answer tells us nothing about what happened before we arrived. According to her, the mayor gave her information. Now he lies on the ground, burned. Kuma is already talking about leaving.
 
 <figure class="diary-illustration">
-  <img src="{{ '/assets/images/diary/acte-8/retorn-placa/retorn-placa.png' | relative_url }}" alt="Khor questions Kuma beside three burned people; Kuna stands among the shocked villagers." loading="lazy">
+  <img src="{{ '/assets/images/diary/acte-8/retorn-placa-lateral/retorn-placa-lateral.png' | relative_url }}" alt="Khor questions Kuma beside three burned people; Kuna stands among the shocked villagers." loading="lazy">
 </figure>
 
 With the smell still in my nose, we tell her what we found and return to the factory. Kuna follows. Khor goes over to her.

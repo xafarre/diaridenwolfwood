@@ -34,7 +34,7 @@ images:
 - path: /assets/images/diary/acte-8/fabrica/fabrica.png
   alt: Kairo, Gebedayah y Nicholas examinan los indicios de ocupación reciente de
     la fábrica.
-- path: /assets/images/diary/acte-8/retorn-placa/retorn-placa.png
+- path: /assets/images/diary/acte-8/retorn-placa-lateral/retorn-placa-lateral.png
   alt: Khor pide explicaciones a Kuma ante tres personas quemadas; Kuna está entre
     los vecinos conmocionados.
 - path: /assets/images/diary/acte-8/kuna-silenci/kuna-silenci.png
@@ -346,7 +346,7 @@ El olor a quemado nos recibe antes de que podamos entender qué ha pasado. Kuma 
 La respuesta no nos dice qué ha pasado antes de que llegáramos. Según ella, el alcalde le ha dado información. Ahora está en el suelo, quemado. Kuma ya habla de marcharse.
 
 <figure class="diary-illustration">
-  <img src="{{ '/assets/images/diary/acte-8/retorn-placa/retorn-placa.png' | relative_url }}" alt="Khor pide explicaciones a Kuma ante tres personas quemadas; Kuna está entre los vecinos conmocionados." loading="lazy">
+  <img src="{{ '/assets/images/diary/acte-8/retorn-placa-lateral/retorn-placa-lateral.png' | relative_url }}" alt="Khor pide explicaciones a Kuma ante tres personas quemadas; Kuna está entre los vecinos conmocionados." loading="lazy">
 </figure>
 
 Con aquel olor aún en la nariz, le explicamos lo que hemos encontrado y volvemos hacia la fábrica. Kuna nos sigue. Khor se le acerca.

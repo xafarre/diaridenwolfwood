@@ -15,7 +15,7 @@ language: es
 translation_key: diary-act-8
 section: diary
 images:
-- path: /assets/images/diary/acte-8/crida-kuma/crida-kuma.png
+- path: /assets/images/diary/acte-8/crida-kuma-jove/crida-kuma-jove.png
   alt: Kuma da órdenes ante el grupo, con Kuna sentada al fondo.
 - path: /assets/images/diary/acte-8/transport/transport.png
   alt: El grupo viaja en un transporte de tres ruedas con plataforma abierta y motor
@@ -50,7 +50,7 @@ Nos reunimos ante ella. Ahora que la tengo cerca, me cuesta dejar de fijarme en 
 Cuando se pone de lado, le veo unas aberturas en la espalda, junto a las costillas. Cuento tres o cuatro a cada lado. Su disposición me recuerda a unas tomas de conexión; quizá encaje algún tubo, pero no veo nada que me permita asegurarlo. Me fijo en los bordes, intentando entender qué estoy mirando, y acabo devolviendo la mirada a su cara. Partiremos con ella sin que sepa mucho más que su nombre y su cargo.
 
 <figure class="diary-illustration">
-  <img src="{{ '/assets/images/diary/acte-8/crida-kuma/crida-kuma.png' | relative_url }}" alt="Kuma da órdenes ante el grupo, con Kuna sentada al fondo." loading="lazy">
+  <img src="{{ '/assets/images/diary/acte-8/crida-kuma-jove/crida-kuma-jove.png' | relative_url }}" alt="Kuma da órdenes ante el grupo, con Kuna sentada al fondo." loading="lazy">
 </figure>
 
 La preparación queda en manos de Toni, que nos muestra porras, rifles y armas de pólvora.

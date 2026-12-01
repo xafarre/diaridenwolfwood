@@ -15,7 +15,7 @@ language: en
 translation_key: diary-act-8
 section: diary
 images:
-- path: /assets/images/diary/acte-8/crida-kuma/crida-kuma.png
+- path: /assets/images/diary/acte-8/crida-kuma-jove/crida-kuma-jove.png
   alt: Kuma gives the group their orders, with Kuna seated behind her.
 - path: /assets/images/diary/acte-8/transport/transport.png
   alt: The group travels on a three-wheeled transport with an open platform and rear
@@ -48,7 +48,7 @@ We gather in front of her. Now that she is close, I find it hard to stop studyin
 When she turns sideways, I notice openings in her back, near the ribs. I count three or four on each side. Their arrangement suggests connection ports; perhaps some kind of tube fits into them, but I see nothing that would confirm it. I study the edges, trying to understand what I am looking at, before returning my gaze to her face. We will be leaving with her knowing little more than her name and rank.
 
 <figure class="diary-illustration">
-  <img src="{{ '/assets/images/diary/acte-8/crida-kuma/crida-kuma.png' | relative_url }}" alt="Kuma gives the group their orders, with Kuna seated behind her." loading="lazy">
+  <img src="{{ '/assets/images/diary/acte-8/crida-kuma-jove/crida-kuma-jove.png' | relative_url }}" alt="Kuma gives the group their orders, with Kuna seated behind her." loading="lazy">
 </figure>
 
 Toni takes charge of our preparations, laying out clubs, rifles and other gunpowder weapons.

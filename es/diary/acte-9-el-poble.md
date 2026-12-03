@@ -3,8 +3,8 @@ layout: act
 type: act
 id: acte-9-el-poble
 chapter: null
-title: El pueblo
-display_title: El pueblo
+title: Cenizas de indiferencia
+display_title: Cenizas de indiferencia
 summary: Un rastro desviado nos lleva a un pueblo donde investigamos la fábrica mientras
   Kuma consigue respuestas por su cuenta.
 label: Acto IX

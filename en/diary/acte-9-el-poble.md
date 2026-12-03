@@ -3,8 +3,8 @@ layout: act
 type: act
 id: acte-9-el-poble
 chapter: null
-title: The Village
-display_title: The Village
+title: Ashes of Indifference
+display_title: Ashes of Indifference
 summary: A branching trail leads us to a village where we investigate the factory
   while Kuma gets answers her own way.
 label: Act IX

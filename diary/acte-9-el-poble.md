@@ -3,8 +3,8 @@ layout: act
 type: act
 id: acte-9-el-poble
 chapter: null
-title: El poble
-display_title: El poble
+title: Cendres d’indiferència
+display_title: Cendres d’indiferència
 summary: Un rastre desviat ens porta a un poble on investiguem la fàbrica mentre Kuma
   obté respostes pel seu compte.
 label: Acte IX

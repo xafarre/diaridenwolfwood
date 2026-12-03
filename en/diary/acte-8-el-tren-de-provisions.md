@@ -14,14 +14,14 @@ status: published
 language: en
 translation_key: diary-act-8
 section: diary
-cover_image: /assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png
+cover_image: /assets/images/diary/acte-8/tren-arribada/tren-arribada.png
 images:
 - path: /assets/images/diary/acte-8/crida-kuma-jove/crida-kuma-jove.png
   alt: Kuma gives the group their orders, with Kuna seated behind her.
 - path: /assets/images/diary/acte-8/transport/transport.png
   alt: The group travels on a three-wheeled transport with an open platform and rear
     engine.
-- path: /assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png
+- path: /assets/images/diary/acte-8/tren-arribada/tren-arribada.png
   alt: The transport stops beside the derailed wagons and scattered cargo.
 - path: /assets/images/diary/acte-8/despertar-kairo/despertar-kairo.png
   alt: Kairo comes round inside the wagon as Nicholas and Khor attend to him.
@@ -58,7 +58,7 @@ Obanic comes for us before dawn. They take us to a military transport with three
 We follow the railway until smoke appears in the distance. Farther on we find the train: some fourteen wagons covered in graffiti. The rear wagons are still on the rails. Explosions have thrown the middle ones out of place and scattered their cargo, while those at the front derailed in the crash. The locomotive is gone; it is the one that reached the town to raise the alarm.
 
 <figure class="diary-illustration">
-  <img src="{{ '/assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png' | relative_url }}" alt="The transport stops beside the derailed wagons and scattered cargo." loading="lazy">
+  <img src="{{ '/assets/images/diary/acte-8/tren-arribada/tren-arribada.png' | relative_url }}" alt="The transport stops beside the derailed wagons and scattered cargo." loading="lazy">
 </figure>
 
 The others get down and head towards the rear of the train. Khor, Gebedayah and I stay with two of Franco’s men. At first I see only wreckage and graffiti, but Khor enters the first wagon and calls me over. A man is lying on the floor.

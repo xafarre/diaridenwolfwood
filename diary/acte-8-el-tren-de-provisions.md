@@ -14,14 +14,14 @@ status: published
 language: ca
 translation_key: diary-act-8
 section: diary
-cover_image: /assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png
+cover_image: /assets/images/diary/acte-8/tren-arribada/tren-arribada.png
 images:
 - path: /assets/images/diary/acte-8/crida-kuma-jove/crida-kuma-jove.png
   alt: Kuma dona ordres davant del grup, amb Kuna asseguda al fons.
 - path: /assets/images/diary/acte-8/transport/transport.png
   alt: El grup viatja en un transport de tres rodes amb plataforma oberta i motor
     posterior.
-- path: /assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png
+- path: /assets/images/diary/acte-8/tren-arribada/tren-arribada.png
   alt: El transport s’atura al costat dels vagons descarrilats i la càrrega escampada.
 - path: /assets/images/diary/acte-8/despertar-kairo/despertar-kairo.png
   alt: Kairo torna en si dins del vagó mentre Nicholas i Khor l’atenen.
@@ -59,7 +59,7 @@ La matinada següent ens ve a buscar Obanic. Ens porten fins a un transport mili
 Seguim el traçat de les vies fins que veiem fum a la llunyania. Més endavant apareix el tren, uns catorze vagons coberts de pintades. Els de cua encara són sobre les vies; al mig, les explosions els han tret de lloc i han escampat la càrrega, mentre que els del davant han descarrilat en l’accident. La locomotora no hi és: és la que ha arribat al poble per donar l’alerta.
 
 <figure class="diary-illustration">
-  <img src="{{ '/assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png' | relative_url }}" alt="El transport s’atura al costat dels vagons descarrilats i la càrrega escampada." loading="lazy">
+  <img src="{{ '/assets/images/diary/acte-8/tren-arribada/tren-arribada.png' | relative_url }}" alt="El transport s’atura al costat dels vagons descarrilats i la càrrega escampada." loading="lazy">
 </figure>
 
 La resta baixa i es dirigeix cap al final del tren. Khor, Gebedayah i jo ens quedem amb dos homes de Franco. A primer cop d’ull només hi veig els estralls i les pintades, però Khor entra al primer vagó i em crida. Hi ha un home estès a terra.

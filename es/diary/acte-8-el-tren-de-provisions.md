@@ -14,14 +14,14 @@ status: published
 language: es
 translation_key: diary-act-8
 section: diary
-cover_image: /assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png
+cover_image: /assets/images/diary/acte-8/tren-arribada/tren-arribada.png
 images:
 - path: /assets/images/diary/acte-8/crida-kuma-jove/crida-kuma-jove.png
   alt: Kuma da órdenes ante el grupo, con Kuna sentada al fondo.
 - path: /assets/images/diary/acte-8/transport/transport.png
   alt: El grupo viaja en un transporte de tres ruedas con plataforma abierta y motor
     trasero.
-- path: /assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png
+- path: /assets/images/diary/acte-8/tren-arribada/tren-arribada.png
   alt: El transporte se detiene junto a los vagones descarrilados y la carga esparcida.
 - path: /assets/images/diary/acte-8/despertar-kairo/despertar-kairo.png
   alt: Kairo vuelve en sí dentro del vagón mientras Nicholas y Khor lo atienden.
@@ -59,7 +59,7 @@ De madrugada viene a buscarnos Obanic. Nos llevan hasta un transporte militar de
 Seguimos el trazado de las vías hasta que vemos humo a lo lejos. Más adelante aparece el tren, unos catorce vagones cubiertos de pintadas. Los de cola siguen sobre las vías; en el centro, las explosiones los han sacado de su sitio y han esparcido la carga, mientras que los delanteros han descarrilado en el accidente. La locomotora no está: es la que ha llegado al pueblo para dar la alerta.
 
 <figure class="diary-illustration">
-  <img src="{{ '/assets/images/diary/acte-8/tren-descarrilat/tren-descarrilat.png' | relative_url }}" alt="El transporte se detiene junto a los vagones descarrilados y la carga esparcida." loading="lazy">
+  <img src="{{ '/assets/images/diary/acte-8/tren-arribada/tren-arribada.png' | relative_url }}" alt="El transporte se detiene junto a los vagones descarrilados y la carga esparcida." loading="lazy">
 </figure>
 
 Los demás bajan y se dirigen al final del tren. Khor, Gebedayah y yo nos quedamos con dos hombres de Franco. A primera vista solo veo los destrozos y las pintadas, pero Khor entra en el primer vagón y me llama. Hay un hombre tendido en el suelo.

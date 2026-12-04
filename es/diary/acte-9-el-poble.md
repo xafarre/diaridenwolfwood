@@ -16,8 +16,14 @@ translation_key: diary-act-el-poble
 section: diary
 cover_image: /assets/images/diary/acte-8/arribada-poble/arribada-poble.png
 images:
+- path: /assets/images/diary/acte-9/cami-poble/cami-poble.png
+  alt: El grupo camina hacia el pueblo por el sendero árido, con la fábrica apartada
+    a la izquierda.
 - path: /assets/images/diary/acte-8/arribada-poble/arribada-poble.png
   alt: Los vendedores recogen cuando el grupo entra en la plaza del pueblo.
+- path: /assets/images/diary/acte-9/estable/estable.png
+  alt: Nicholas examina a la mujer en el establo mientras Kairo, Gebedayah y Khor
+    observan; los zapatos están en el suelo.
 - path: /assets/images/diary/acte-8/fabrica/fabrica.png
   alt: Kairo, Gebedayah y Nicholas examinan los indicios de ocupación reciente de
     la fábrica.
@@ -92,6 +98,10 @@ Kuna le toca la cabeza.
 
 De lejos, el pueblo parece vacío. Hay molinos de viento, suciedad y casas muy juntas, amontonadas alrededor de una torre con reloj y cúpula. En una zona de establos vemos caballos. A la izquierda queda una fábrica.
 
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-9/cami-poble/cami-poble.png' | relative_url }}" alt="El grupo camina hacia el pueblo por el sendero árido, con la fábrica apartada a la izquierda." loading="lazy">
+</figure>
+
 Kuma se detiene sobre una piedra y nos ordena investigar. Kuna lo celebra y entra corriendo en el pueblo. La seguimos hasta la plaza, donde se queda un momento mirando la torre antes de volver a arrancar y desaparecer de nuestra vista. Un cartel identifica el edificio como el ayuntamiento.
 
 Aquí sí hay gente. La plaza es semicircular, con tres puestecillos y unas cinco personas que caminan por ella, algunas con cestas. En un comercio, las letras están pintadas de verde. Alguien asoma la cabeza por una ventana y la cierra. A medida que nos ven, los vendedores empiezan a recoger. Kuma llega mientras nosotros aún buscamos a Kuna con la mirada.
@@ -129,6 +139,10 @@ Me arrodillo para examinarla. Lleva más de un día muerta; encuentro signos de 
 —Lleva más de un día muerta. La han violado. La muerte parece por asfixia.
 
 También faltan caballos y monturas. Pienso que quizá la hayan matado para llevárselos, pero no tenemos a nadie que lo confirme. Los zapatos, el cuerpo y los animales que faltan son lo que hemos encontrado; la relación entre una cosa y otra todavía la estamos suponiendo.
+
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-9/estable/estable.png' | relative_url }}" alt="Nicholas examina a la mujer en el establo mientras Kairo, Gebedayah y Khor observan; los zapatos están en el suelo." loading="lazy">
+</figure>
 
 Nos dirigimos a la fábrica. Está apartada, aislada, y no hay manera de acercarse a escondidas. Khor trepa por la pared con las garras y mira por una ventana. No ve nada y se queda arriba mientras los demás entramos.
 

@@ -16,8 +16,13 @@ translation_key: diary-act-el-poble
 section: diary
 cover_image: /assets/images/diary/acte-8/arribada-poble/arribada-poble.png
 images:
+- path: /assets/images/diary/acte-9/cami-poble/cami-poble.png
+  alt: El grup camina cap al poble pel sender àrid, amb la fàbrica apartada a l’esquerra.
 - path: /assets/images/diary/acte-8/arribada-poble/arribada-poble.png
   alt: Els venedors recullen quan el grup entra a la plaça del poble.
+- path: /assets/images/diary/acte-9/estable/estable.png
+  alt: Nicholas examina la dona a l’estable mentre Kairo, Gebedayah i Khor observen;
+    les sabates són a terra.
 - path: /assets/images/diary/acte-8/fabrica/fabrica.png
   alt: Kairo, Gebedayah i Nicholas examinen els indicis d’ocupació recent de la fàbrica.
 - path: /assets/images/diary/acte-8/retorn-placa-lateral/retorn-placa-lateral.png
@@ -91,6 +96,10 @@ Kuna li toca el cap.
 
 De lluny, el poble sembla buit. Hi ha molins de vent, brutícia i cases molt juntes, amuntegades al voltant d’una torre amb rellotge i cúpula. En una zona d’estables veiem cavalls. A l’esquerra queda una fàbrica.
 
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-9/cami-poble/cami-poble.png' | relative_url }}" alt="El grup camina cap al poble pel sender àrid, amb la fàbrica apartada a l’esquerra." loading="lazy">
+</figure>
+
 Kuma s’atura sobre una pedra i ens ordena investigar. Kuna ho celebra i surt corrent cap a dins. La seguim fins a la plaça, on es queda un moment mirant la torre abans de tornar a arrencar i desaparèixer del nostre davant. Un cartell identifica l’edifici com l’ajuntament.
 
 Aquí sí que hi ha gent. La plaça és semicircular, amb tres paradetes i unes cinc persones que hi caminen, algunes amb cistelles. En un comerç, les lletres estan pintades de verd. Algú treu el cap per una finestra i la tanca. A mesura que ens veuen, els venedors comencen a recollir. Kuma arriba mentre nosaltres encara busquem Kuna amb la mirada.
@@ -128,6 +137,10 @@ M’hi ajupo per examinar-la. Ha mort fa més d’un dia; hi trobo signes d’of
 —Fa més d’un dia que és morta. L’han violada. La mort sembla per ofegament.
 
 També falten cavalls i muntures. Penso que potser l’han matada per endur-se’ls, però no tenim ningú que ens ho confirmi. Les sabates, el cos i els animals que falten són el que hem trobat; la relació entre una cosa i l’altra encara l’estem suposant.
+
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-9/estable/estable.png' | relative_url }}" alt="Nicholas examina la dona a l’estable mentre Kairo, Gebedayah i Khor observen; les sabates són a terra." loading="lazy">
+</figure>
 
 Ens dirigim a la fàbrica. Està apartada, aïllada, i no hi ha manera d’acostar-s’hi d’amagat. Khor s’enfila per la paret amb les urpes i mira per una finestra. No hi veu res i es queda a dalt mentre els altres entrem.
 

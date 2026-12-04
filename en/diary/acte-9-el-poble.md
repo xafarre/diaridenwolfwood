@@ -16,8 +16,14 @@ translation_key: diary-act-el-poble
 section: diary
 cover_image: /assets/images/diary/acte-8/arribada-poble/arribada-poble.png
 images:
+- path: /assets/images/diary/acte-9/cami-poble/cami-poble.png
+  alt: The group walks towards the village along the dry path, with the factory standing
+    apart on the left.
 - path: /assets/images/diary/acte-8/arribada-poble/arribada-poble.png
   alt: Vendors pack up as the group enters the village square.
+- path: /assets/images/diary/acte-9/estable/estable.png
+  alt: Nicholas examines the woman in the stable while Kairo, Gebedayah and Khor watch;
+    her shoes lie on the ground.
 - path: /assets/images/diary/acte-8/fabrica/fabrica.png
   alt: Kairo, Gebedayah and Nicholas examine signs of recent occupation in the factory.
 - path: /assets/images/diary/acte-8/retorn-placa-lateral/retorn-placa-lateral.png
@@ -91,6 +97,10 @@ Kuna touches his head.
 
 From a distance, the village looks empty. There are windmills, dirt and tightly packed houses clustered around a clock tower topped by a dome. We see horses in a stable area. A factory stands to the left.
 
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-9/cami-poble/cami-poble.png' | relative_url }}" alt="The group walks towards the village along the dry path, with the factory standing apart on the left." loading="lazy">
+</figure>
+
 Kuma stops on a rock and orders us to investigate. Kuna welcomes the idea and runs into the village. We follow her to the square, where she pauses to look at the clock tower before setting off again and vanishing from sight. A sign identifies the building as the town hall.
 
 There are people here. The square is semicircular, with three small stalls and about five people walking through it, some carrying baskets. One shop has green painted lettering. Someone leans out of a window, then closes it. As they notice us, the vendors begin packing up. Kuma arrives while we are still looking around for Kuna.
@@ -128,6 +138,10 @@ I kneel to examine her. She has been dead for more than a day; I find signs of s
 “She’s been dead for over a day. She was raped. She appears to have died of suffocation.”
 
 Horses and saddles are missing too. I think they may have killed her to steal them, but no one can confirm it. The shoes, the body and the missing animals are what we have found; the connection between them is still our assumption.
+
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-9/estable/estable.png' | relative_url }}" alt="Nicholas examines the woman in the stable while Kairo, Gebedayah and Khor watch; her shoes lie on the ground." loading="lazy">
+</figure>
 
 We head for the factory. It stands apart, isolated, with no way to approach unseen. Khor climbs the wall with his claws and looks through a window. He sees nothing and stays up there while the rest of us go inside.
 

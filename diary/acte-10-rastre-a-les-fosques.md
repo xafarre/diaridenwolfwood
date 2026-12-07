@@ -16,6 +16,12 @@ images:
 - alt: Kuma indica una direcció davant de Khor i Kairo, mentre Kuna es gira per marxar
     i una obertura il·luminada es veu al fons.
   path: /assets/images/diary/acte-9/repartiment-sortides/repartiment-sortides.png
+- path: /assets/images/diary/acte-10/khor-fusio/khor-fusio.png
+  alt: Khor es fon amb el terra pedregós, amb el tors encara recognoscible i la part
+    inferior de la figura estesa en plecs que es confonen amb la terra.
+- path: /assets/images/diary/acte-10/khor-exploracio/khor-exploracio.png
+  alt: Els ulls de Khor sobresurten arran del terra mentre observa una sala amb caixes,
+    lones, gent preparant material i altres descansant, davant de dos passadissos.
 label: Acte X
 language: ca
 layout: act
@@ -57,15 +63,41 @@ En aixecar la vista li veig una lluïssor als ulls, i també als de Kuna. M’es
   <img src="{{ '/assets/images/diary/acte-9/relleu-khor/relleu-khor.png' | relative_url }}" alt="Kairo examina el terra en la penombra; Kuma indica a Khor que passi al davant mentre Kuna observa al darrere." loading="lazy">
 </figure>
 
-Amb Khor al davant arribem a la llera d’un riu que fa anys que no duu aigua. Ara ja sento veus i veig llum que es filtra per unes esquerdes. A fora hi distingeixo tres persones. Khor es fon amb la terra i em quedo mirant les esquerdes mentre espero que torni.
+Amb Khor al davant arribem a la llera d’un riu que fa anys que no duu aigua. Ara ja sento veus i veig llum que es filtra per unes esquerdes. A fora hi distingeixo tres persones.
 
 <figure class="diary-illustration">
   <img src="{{ '/assets/images/diary/acte-9/llera-seca/llera-seca.png' | relative_url }}" alt="Tres figures davant d’una obertura il·luminada a la riba rocosa d’una llera seca, amb llum entre les esquerdes en plena nit." loading="lazy">
 </figure>
 
-—Allà dins hi deu haver una vintena de persones, potser més —diu a Kuma quan torna—. Hi tenen capses. A banda de l’entrada hi ha dues sortides. Una queda entre la vegetació, molt espessa. L’altra em sembla impracticable.
+Khor comença a fondre’s davant meu. La seva figura perd consistència i es confon amb el terra mentre jo encara intento entendre què estic veient. Em quedo mirant el lloc on era, fins i tot quan ja ha desaparegut.
 
-Calcula que hi ha almenys dos vigilants a cada sortida. Encara intento situar-les respecte de les veus que sento quan Kuma ens assigna les posicions.
+—Ets una caixa de sorpreses —diu Kuma.
+
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-10/khor-fusio/khor-fusio.png' | relative_url }}" alt="Khor es fon amb el terra pedregós, amb el tors encara recognoscible i la part inferior de la figura estesa en plecs que es confonen amb la terra." loading="lazy">
+</figure>
+
+La veu de Kuma em fa tornar a mirar les esquerdes il·luminades. Khor ha entrat a reconèixer la cova i ens toca esperar.
+
+Quan torna, ens explica que per observar ha hagut de treure els ulls per damunt del terra. Intento imaginar aquella mirada arran de les pedres, amb la resta del cos fosa a sota.
+
+—Hi deu haver una vintena de persones, potser més. Estan organitzats. N’he vist uns deu descansant i uns vuit preparant material per a la marxa. Diria que volen sortir a l’alba, però estan alerta.
+
+Ens descriu una successió de passos estrets i espais més amples. Abans de la bifurcació cap a les dues sortides hi ha una sala més diàfana, amb molt material cobert amb lones.
+
+—També hi ha caixes. Per l’aspecte, semblen del tren.
+
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-10/khor-exploracio/khor-exploracio.png' | relative_url }}" alt="Els ulls de Khor sobresurten arran del terra mentre observa una sala amb caixes, lones, gent preparant material i altres descansant, davant de dos passadissos." loading="lazy">
+</figure>
+
+Mentre l’escolto, intento situar aquella càrrega respecte de les llums que hem vist des de fora.
+
+—Una sortida queda entre la vegetació, molt espessa. L’altra em sembla impracticable. Hi ha uns dos vigilants a cadascuna. No n’he trobat cap més.
+
+De vehicles, en canvi, no n’ha vist. Tampoc no ha trobat cap espai que en contingui. Hem seguit els seus rastres fins aquí i ara sabem on hi ha la càrrega, però encara ignorem on són les màquines. Em pregunto com pensen endur-se tot aquell material quan marxin.
+
+Kuma ens assigna les posicions mentre encara intento compondre el recorregut que ens ha descrit.
 
 —Kuna, tu a la de la vegetació. Jo em quedo a l’entrada principal.
 

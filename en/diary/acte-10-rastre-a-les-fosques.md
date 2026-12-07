@@ -16,6 +16,12 @@ images:
 - alt: Kuma points out a direction to Khor and Kairo while Kuna turns to leave, with
     a lit opening in the distance.
   path: /assets/images/diary/acte-9/repartiment-sortides/repartiment-sortides.png
+- path: /assets/images/diary/acte-10/khor-fusio/khor-fusio.png
+  alt: Khor melts into the stony ground, his torso still recognisable while his lower
+    body spreads into folds that blend with the earth.
+- path: /assets/images/diary/acte-10/khor-exploracio/khor-exploracio.png
+  alt: Khor’s eyes emerge at ground level as he observes a chamber with crates, tarpaulins,
+    people preparing supplies and others resting, before two passages.
 label: Act X
 language: en
 layout: act
@@ -57,15 +63,41 @@ When I look up, I catch a gleam in her eyes, and in Kuna’s too. I strain to ma
   <img src="{{ '/assets/images/diary/acte-9/relleu-khor/relleu-khor.png' | relative_url }}" alt="Kairo examines the ground in the dim light as Kuma tells Khor to take the lead and Kuna watches from behind." loading="lazy">
 </figure>
 
-With Khor leading, we reach the bed of a river that has been dry for years. Now I can hear voices and see light filtering through cracks. I make out three people outside. Khor merges with the earth, and I watch the cracks while I wait for him to return.
+With Khor leading, we reach the bed of a river that has been dry for years. Now I can hear voices and see light filtering through cracks. I make out three people outside.
 
 <figure class="diary-illustration">
   <img src="{{ '/assets/images/diary/acte-9/llera-seca/llera-seca.png' | relative_url }}" alt="Three figures stand before a lit opening in the rocky bank of a dry riverbed, with light shining through cracks at night." loading="lazy">
 </figure>
 
-“There must be twenty people in there, perhaps more,” he tells Kuma when he returns. “They have crates. There are two ways out besides the entrance. One is hidden among thick vegetation. The other looks impassable.”
+Khor begins to melt before my eyes. His outline loses its solidity and blends into the ground while I am still trying to understand what I am seeing. I keep staring at the place where he stood, even after he has vanished.
 
-He reckons there are at least two guards at each exit. I am still trying to place them in relation to the voices I can hear when Kuma assigns our positions.
+“You’re full of surprises,” Kuma says.
+
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-10/khor-fusio/khor-fusio.png' | relative_url }}" alt="Khor melts into the stony ground, his torso still recognisable while his lower body spreads into folds that blend with the earth." loading="lazy">
+</figure>
+
+Kuma’s voice draws my gaze back to the lit cracks. Khor has gone in to scout the cave, and we have to wait.
+
+When he returns, he explains that he had to raise his eyes above the ground to see. I try to picture that gaze at stone level, the rest of his body melted beneath it.
+
+“There must be twenty people, perhaps more. They’re organised. I saw about ten resting and another eight getting supplies ready to move. I’d say they mean to leave at dawn, but they’re alert.”
+
+He describes a succession of narrow passages and wider spaces. Before the route branches towards the two exits, there is a more open chamber with a great deal of material covered by tarpaulins.
+
+“There are crates too. They look like they came from the train.”
+
+<figure class="diary-illustration">
+  <img src="{{ '/assets/images/diary/acte-10/khor-exploracio/khor-exploracio.png' | relative_url }}" alt="Khor’s eyes emerge at ground level as he observes a chamber with crates, tarpaulins, people preparing supplies and others resting, before two passages." loading="lazy">
+</figure>
+
+As I listen, I try to place the cargo in relation to the lights we saw from outside.
+
+“One exit is among thick vegetation. The other looks impassable. There are about two guards at each. I haven’t found any others.”
+
+He has seen no vehicles, though, nor found any space containing them. We followed their tracks here, and now we know where the cargo is, but we still do not know where the machines are. I wonder how they mean to take all that material with them when they leave.
+
+Kuma assigns our positions while I am still piecing together the route he has described.
 
 “Kuna, take the one in the vegetation. I’ll stay at the main entrance.”
 
